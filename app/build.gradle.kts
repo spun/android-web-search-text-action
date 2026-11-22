@@ -13,7 +13,7 @@ android {
     namespace = "com.spundev.websearchtextaction"
     compileSdk {
         version = release(37) {
-            minorApiLevel = 0
+            minorApiLevel = 2
         }
     }
 
